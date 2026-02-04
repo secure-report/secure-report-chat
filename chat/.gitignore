@@ -1,0 +1,7 @@
+.env
+envInfo/
+envInfo
+envchat/
+envM/
+__pycache__/
+venv
